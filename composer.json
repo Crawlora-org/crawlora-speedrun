@@ -1,6 +1,6 @@
 {
   "name": "crawlora/speedrun",
-  "description": "Crawlora Speedrun.com API client with 20 endpoints for game and category discovery, leaderboards, records, variables, and run metadata",
+  "description": "PHP client for Crawlora's hosted Speedrun.com API. Access game and category discovery, leaderboards, records, variables, and run metadata.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -44,6 +44,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=speedrun-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-speedrun",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=speedrun-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-speedrun/blob/main/php/README.md"
   }
 }

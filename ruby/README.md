@@ -2,6 +2,8 @@
 
 This Ruby gem calls Crawlora's hosted Speedrun.com API at `https://api.crawlora.net/api/v1`. It exposes 20 endpoints covering game and category discovery, leaderboards, records, variables, and run metadata; it does not call or scrape Speedrun.com directly. Requests require your Crawlora API key and use your account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=speedrun-ruby-playground) · [Sign up](https://crawlora.net/signup?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=speedrun-ruby-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=speedrun-ruby-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=speedrun-ruby-pricing)
+
 ## Install
 
 ```ruby

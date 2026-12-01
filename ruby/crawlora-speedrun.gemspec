@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-speedrun"
   spec.version = Crawlora::Speedrun::VERSION
   spec.summary = "Speedrun.com API client for Crawlora (20 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted Speedrun.com API. Covers game and category discovery, leaderboards, records, variables, and run metadata across 20 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted Speedrun.com API. Access game and category discovery, leaderboards, records, variables, and run metadata. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"

@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "crawlora-speedrun"
 version = "0.1.0"
-description = "Crawlora Speedrun.com API client with 20 endpoints for game and category discovery, leaderboards, records, variables, and run metadata"
+description = "Python client for Crawlora's hosted Speedrun.com API. Access game and category discovery, leaderboards, records, variables, and run metadata."
 readme = "README.md"
 keywords = ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "speedrun", "speedrun-com", "speedrun-api", "speedrun-com-api", "speedrun-scraper", "speedrun-com-scraper", "speedrun-data", "speedrun-com-data", "speedrun-game-category-discovery", "speedrun-leaderboards", "speedrun-records", "speedrun-variables", "speedrun-run-metadata"]
 requires-python = ">=3.10"
